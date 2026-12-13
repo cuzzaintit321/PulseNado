@@ -2,6 +2,8 @@
 
 A Linux desktop resource monitor for GNOME. The GTK 4 and Libadwaita window contains a WebKitGTK dashboard. Python collects data with psutil. No local HTTP service, account, telemetry, or cloud backend.
 
+**Copyright © 2026 Jason Paul Edwards. All rights reserved.** See [LICENSE](LICENSE) for terms covering the original code, documentation, and artwork. [Request permission](https://jasonpauledwards.com/) before reusing protected material beyond those terms.
+
 ## Install on Fedora Workstation
 
 Clone the repository or extract its ZIP. Open a terminal in the PulseNado folder and run
