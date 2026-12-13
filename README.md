@@ -1,4 +1,4 @@
-# PulseNado
+# ![PulseNado — Linux System Monitor](assets/pulsenado-cover.png)
 
 A Linux desktop resource monitor for GNOME. The GTK 4 and Libadwaita window contains a WebKitGTK dashboard. Python collects data with psutil. No local HTTP service, account, telemetry, or cloud backend.
 
